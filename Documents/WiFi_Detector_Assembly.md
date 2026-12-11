@@ -37,7 +37,7 @@ We went with the reflow oven route.
 
 ---
 
-## 4. Upload Firmware
+## 4. Upload Software
 
 1. Install **Arduino IDE**.
 2. upload the code from the software section to the arduino nano
