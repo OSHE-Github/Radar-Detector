@@ -29,7 +29,3 @@ This Bill of Materials summarizes the components purchased for the **2.4 GHz Wi-
 | A1 | **Arduino Nano v3.x** | A000005 · Arduino Nano module footprint | 1 | $25.70 | $25.70 | [DigiKey](https://www.digikey.com/) — 1050-1001-ND |
 
 **Total Component Cost: $62.76**
-
----
-
-*Source: Wifi Detector October26' order.xlsx — Parts worksheet.*
