@@ -30,8 +30,6 @@ This Bill of Materials summarizes the components purchased for the **2.4 GHz Wi-
 
 **Total Component Cost: $62.76**
 
-> **Notes:** Quantities represent the quantities listed in the purchasing spreadsheet (including multiple pieces of passives), not necessarily the quantity installed on a single assembled PCB. Unit costs and totals are taken directly from the supplied BOM. The first unlabeled line item is identified as the 2.4 GHz antenna.
-
 ---
 
 *Source: Wifi Detector October26' order.xlsx — Parts worksheet.*
