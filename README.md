@@ -1,30 +1,37 @@
 # Radar-Detector
 
 ## Project Details
-#### a fully open-source radar detector that can be easily replicated by others. Unlike existing commercial solutions, which are proprietary, this design will provide transparency, customization, and accessibility to users. By creating the first truly open-source radar detector, the project expands available options for individuals interested in building, modifying, or better understanding radar detection technology.
-#### This device is powered by the 12V port that's in every commercial vehicle by using a 5V adapter and USB-C connector on board.
+#### an open-source WiFi detector that can be easily replicated by others. This device can read the strength of a 2.4GHz wifi signal inside the room you are in. Whether you want to check the coverage of your wifi or want to drive an old Volt-Ammeter from pre WWII we have you covered.
+
+#### This device is powered by a standard USB-C connection, and operates entirely on 5V.
 
 ## Current State
 #### The current Design includes
-#### - Completed RF and Control Board
-#### - Completed Antenna and Waveguide
-#### - A breadboarded circuit for K band detection
+#### - Completed Board Centered around the AD8317 Device
+#### - displays relative data based on Strength of WiFi
+#### - Case that can be modified for your use case
+#### - Through holes to add Buzzer and/or display
 
-## Semester End Report
-#### For the Enterprise Program at Michigan Tech there is a end of semester report for the project to summarize the progress of the project. [Link](https://docs.google.com/document/d/1saLg0oObQiK9GF-1CGu6zWZuvDCvK0RMIuFfh2jqqCw/edit?usp=sharing)
+## Project Structure
+#### Everything is organized in folders as follows:
+#### Software - Code for the Arduino for processing the signal
+#### Hardware - Gerber files for PCB, Files for the case we created
+#### Documents - Assembly instructions, Bill Of Materials, Semester Report
 
-## Relevant Standards
-#### - Traces Were sized appropriately for current being drawn
-#### - No traces can be ran under the main RF lines
-#### - There was fusing put in front of the main power input from the USB-C
-#### - Decoupling capacitors used to reduce noise from voltage sources going into sensitive components
+## Tools Used
+### Hardware
+#### - Soldering Iron
+#### - Multimeter
+#### - Tweezers
+#### - Solder Paste
+#### - 3D Printer
+#### - Reflow Oven (Optional)
+#### - Manual Pick and Place (Optional)
+### Software
+#### - Github
+#### - KiCad
+#### - OpenSCAD
+#### - ArduinoIDE
 
-## Constraints of Design
-#### - when working with high frequencies up to 40GHz you have to use special small components that can handle it
-#### - The material to make a PCB that can handle that high of frequencies is very expensive
-#### - Amplifiers for this frequency are very expensive
-
-## Next Semester Goals
-#### - Look into possible cheaper solutions using modules like what we found for the K band
-#### - Test the Ka band implementation once we have the antenna
-#### - Look into the design on the component for the K band and see if parts of it are re-creatable
+## Where to Start?
+#### Head to the Assembly Instructions located in the Documents Folder
