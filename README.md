@@ -1,4 +1,4 @@
-# Radar-Detector
+# WiFi-Detector
 
 ## Project Details
 #### an open-source WiFi detector that can be easily replicated by others. This device can read the strength of a 2.4GHz WiFi signal in the room. Whether you want to check the coverage of your wifi or want to drive an old Volt-Ammeter from pre WWII for display we have you covered.
