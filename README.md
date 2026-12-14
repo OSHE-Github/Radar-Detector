@@ -33,5 +33,8 @@
 #### - OpenSCAD
 #### - ArduinoIDE
 
+##Things that may need work
+#### We built our design around interfacing with a very old voltmeter which you will most likely not have. There will need to be some adjustments to the PCB and/or case design based on your individual needs for this device. Also there is no support for 5GHz WiFi detection currently, this would require another AD8317 in parallel with the other with the CLPF value adjusted and a dual band WiFi antenna on the input.
+
 ## Where to Start?
 #### Head to the Assembly Instructions located in the Documents Folder
