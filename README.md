@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Documents/Media/OSHE_Logo.png" alt="OSHE_Logo" width="500" />
+<img src="Documents/Media/OSHE_Logo.png" alt="OSHE_Logo" width="40%" />
 
 # OSHE Wifi (Radar) Detector
 
