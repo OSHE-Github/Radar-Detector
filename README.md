@@ -172,7 +172,7 @@ Visit the [`BoMs/`](Documents/WiFi_Detector_BOM.md) page for the full component 
 
 ## PCB Assembly (PCBA) & Setup Guide
 
-1. **Gather Materials:** Order all parts listed in the [`BoMs/`](BoMs) folder.
+1. **Gather Materials:** Order all parts listed in the [`BoMs/`](Documents/WiFi_Detector_BOM.md) folder.
 2. **Order the PCB:** Download the Gerber files from this repository and submit them to a PCB fab house (we used **JLCPCB**).
 3. **Solder Components to the Board:**
    - **Reflow Oven:** Apply solder paste, place all SMD components, and reflow. Afterward, hand-solder through-hole parts (SMA connector, Arduino Nano headers, buzzer, etc.) and inspect for solder bridges—especially around the **AD8317**.
