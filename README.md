@@ -11,8 +11,7 @@
 
 </div>
 
-> [!NOTE]
-> **Current Project Status:** *Completed Prototype & Characterized (Fall 2026)*
+
 
 ---
 
@@ -57,12 +56,10 @@
 
 ## Repository Structure
 
-> **TODO:** Update the folder paths and descriptions below to match the exact directories in this repository.
-
 | Folder | Contents |
 |---|---|
-| [`BoMs/`](BoMs) | Bill of Materials spreadsheet |
-| [`Hardware/`](Hardware) | 3D-printed case/stand CAD/STL files & KiCAD Files |
+| [`BoMs/`](Documents/WiFi_Detector_BOM.md) | Bill of Materials spreadsheet |
+| [`Hardware/`](Documents/Hardware) | 3D-printed case/stand CAD/STL files & KiCAD Files |
 | [`Media/`](Documents/Media) | PCB/Schematic renders, photos, and IDE screenshots |
 | [`Software/`](Software) | Arduino Nano firmware (.ino) |
 
