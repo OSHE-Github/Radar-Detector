@@ -12,6 +12,8 @@ The **OSHE WiFi (Radar) Detector** is a fully open-source, easily replicable 2.4
 
 Originally scoped as a Ka, K, and X band radar detector, the project pivoted mid-semester to the **2.4 GHz WiFi band** to keep hardware costs accessible while preserving the core RF detection architecture. Using a 2.4 GHz antenna, an **AD8317** RF demodulating logarithmic amplifier, and an **Arduino Nano**, the device converts ambient WiFi energy into a readable analog voltage and drives an antique **Central Scientific Company (CENCO) DC Volt-Ammeter** mounted in a custom 3D-printed enclosure.
 
+Link to full report HERE
+
 > [!NOTE]
 > **Current Project Status:** *Completed Prototype & Characterized (Fall 2026)*
 
