@@ -35,7 +35,7 @@ Originally scoped as a Ka, K, and X band radar detector, the project pivoted mid
 |---|---|
 | [`BoMs/`](Documents/WiFi_Detector_BOM.md) | Bill of Materials spreadsheet *(update folder name if different)* |
 | [`Hardware/`](Documents/Hardware) | 3D-printed enclosure & meter stand CAD/STL files, Gerber files |
-| [`KiCad/`](KiCad) | KiCad schematic and RF PCB layout files |
+| [`KiCad/`](Documents/KiCAD) | KiCad schematic and RF PCB layout files |
 | [`Media/`](Media) | PCB/schematic renders, build photos, and IDE screenshots |
 | [`Software/`](Software) | Arduino Nano firmware (`.ino`) |
 
@@ -68,7 +68,7 @@ The **AD8317** converts incoming 2.4 GHz RF energy into a **0.4–1.6 VDC** sign
 
 <div align="center">
 
-![AD8317 Schematic](Media/ad8317-schematic.png)
+![AD8317 Schematic](Documents/Media/AD8317_SCH.png)
 
 *Figure 2: AD8317 RF front-end schematic.*
 
@@ -94,7 +94,7 @@ The board runs entirely on **5 V** via a USB-C receptacle (`USB4125-GF-A-0190`) 
 
 <div align="center">
 
-![USB-C Power Circuit](Media/usbc-power-schematic.png)
+![USB-C Power Circuit](Documents/Media/Power_Supply.png)
 
 *Figure 3: USB-C 5 V power supply schematic.*
 
