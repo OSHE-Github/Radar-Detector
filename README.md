@@ -147,7 +147,7 @@ const byte meterStates[10] = {
 
 ## Bill of Materials (BoM) & Tools Used
 
-Visit the [`BoMs/`](BoMs) page for the full component Bill of Materials for this project.
+Visit the [`BoMs/`](Documents/WiFi_Detector_BOM.md) page for the full component Bill of Materials for this project.
 
 ### Software Tools
 | Software | Cost |
