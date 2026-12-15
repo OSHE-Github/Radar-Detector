@@ -368,7 +368,7 @@ You can test either way. We have it set up for serial monitor testing. Since we 
 
 ## Characterization Data
 
-We tested the average voltage output in an area in the woods with very little wifi activity. When testing this the high point was around **1.6V** and when we sent out Wifi energy from our devices it dropped all the way down to **0.5V** average which is very close to the absolute minimum.
+We tested the average voltage output in an area in the woods with very little wifi activity. When testing this the high point was around **1.6V** and when we sent out Wifi energy from our devices it dropped all the way down to **0.5V** average which is very close to the absolute minimum. Additionally, a few other frequencies were tested including some common UHF radio transmissions and no noticeable change was observed by the detector. It successfully isolated and detected only frequencies near the 2.4 GHz wifi band.
 
 ---
 
