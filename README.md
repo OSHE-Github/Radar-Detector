@@ -273,8 +273,6 @@ const byte meterStates[10] = {
 
 ## Bill of Materials
 
-> **TODO:** Replace the placeholder below with the direct link to your BOM file in this repository.
-
 Visit [BoM](Documents/WiFi_Detector_BOM.md) for the full Bill of Materials for this project.
 
 ---
