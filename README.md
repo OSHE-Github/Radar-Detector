@@ -1,6 +1,6 @@
 <div align="center">
 
-![Michigan Tech Open Source Hardware](Documents/Media/OSHE_Logo.png)
+<img src="Documents/Media/OSHE_Logo.png" alt="OSHE_Logo" width="500" />
 
 # OSHE Wifi (Radar) Detector
 
