@@ -29,4 +29,4 @@ This Bill of Materials summarizes the components purchased for the **2.4 GHz Wi-
 | A1 | **Arduino Nano v3.x** | A000005 · Arduino Nano module footprint | 1 | $25.70 | $25.70 | [DigiKey](https://www.digikey.com/) — 1050-1001-ND |
 | XX | **Optional Display** | OLED 4pin Display | 1 | $9.99 | $9.99  | [Amazon](https://www.amazon.com/Wishiot-Display-Self-Luminous-Compatible-Raspberry/dp/B0D1C51G48/ref=sr_1_1_sspa?channelId=500&clpRedir=Y&dib=eyJ2IjoiMSJ9.wmW83Dmxfyl5RxdfjV1gHlwW13m-YNHOj_O7pUk8C5hXt3PiAUxrzGXYkvY5DOdaPW4KVSTj_WyXlZm-9iJ21uRlLGUR3Q9ECZG9b2AOyb0vd5gkcyYcocDhRf2rk246wnX-L95Xe9TB8UCpu_ZeP42k_7TEGe68WMblCnQvgPEZNuURYh331WjGy8uZ5ERAIjj3bZiqQDyiymKljdPvxUh2eiKjob6ycXbQtuzh55J09QnrrkrcyWGprcrsSEoXg4Bo6nygBVePHsIZkofFdr1xNGsAwrxCK49Pldk9k5I.TxxFHe0vpiUp1rH57HvpKt0jIA1hgULP7xuTPwwrBx4&dib_tag=se&keywords=SSD1306&plpRedirect=mhFallback&qid=1797298181&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)|
 
-**Total Component Cost: $62.76**
+**Total Component Cost: $72.75**
