@@ -54,7 +54,7 @@ Operating at 2.4 GHz (rather than higher radar bands) allowed the use of a stand
 
 <div align="center">
 
-![RF PCB Section](Media/rf-pcb-layout.png)
+![RF PCB Section](Documents/Media/RF_PCB.png)
 
 *Figure 1: RF section of the PCB layout showing via fencing and 50 Ω trace routing.*
 
