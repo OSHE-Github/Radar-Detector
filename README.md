@@ -33,7 +33,7 @@ Originally scoped as a Ka, K, and X band radar detector, the project pivoted mid
 
 | Folder | Contents |
 |---|---|
-| [`BoMs/`](BoMs) | Bill of Materials spreadsheet *(update folder name if different)* |
+| [`BoMs/`](Documents/WiFi_Detector_BOM.md) | Bill of Materials spreadsheet *(update folder name if different)* |
 | [`Hardware/`](Documents/Hardware) | 3D-printed enclosure & meter stand CAD/STL files, Gerber files |
 | [`KiCad/`](KiCad) | KiCad schematic and RF PCB layout files |
 | [`Media/`](Media) | PCB/schematic renders, build photos, and IDE screenshots |
