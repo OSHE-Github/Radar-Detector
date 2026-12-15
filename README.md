@@ -219,6 +219,8 @@ To keep the meter from browning out the nano an array of resistors in parallel a
 
 An unexpected issue was also solved here; the voltage output from a GPIO pin is only 5 volts at no current and drops as current rises. This is to be expected from a microcontroller that was never intended to be a power source but in our case it made display through voltage measurement slightly more challenging. After more napkin sketching and fiddling with the resistors we were able to get the voltmeter to go as high as 4 volts after which adding more GPIO pins would no longer increase the voltage.
 
+---
+
 ### Programming
 We switched back to an Arduino nano from the teensy 4.1 because we no longer needed so much processing power for this project with the switch to wifi. Also the Arduino is a lot cheaper and a lot more user friendly.
 
