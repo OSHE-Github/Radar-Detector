@@ -22,7 +22,7 @@ Originally scoped as a Ka, K, and X band radar detector, the project pivoted mid
 | Document / Section | Link |
 |---|---|
 | Design & Methodology | [Technical Overview](#technical-overview--methodology) |
-| Bill of Materials (BoM) | [`BoMs/`](BoMs) *(update link to your BOM file)* |
+| Bill of Materials (BoM) | [`BoMs/`](Documents/WiFi_Detector_BOM.md) *(update link to your BOM file)* |
 | PCB Assembly & Flashing | [Assembly & Setup Guide](#pcb-assembly-pcba--setup-guide) |
 | Characterization Results | [Characterization & Testing Results](#characterization--testing-results) |
 | References | [References](#references) |
