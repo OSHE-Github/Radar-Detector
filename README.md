@@ -1,13 +1,13 @@
 <div align="center">
 
-![Michigan Tech Open Source Hardware](Media/oshe-logo.png)
+![Michigan Tech Open Source Hardware](Documents/Media/OSHE_logo.png)
 
 # OSHE Wifi (Radar) Detector
 
 **Fall 2026**  
 **Evan Howard, Jordan Chopskie, Hank Van Ast**
 
-![Main Wifi (Radar) Detector](Media/detector-front.jpg)
+![Main Wifi (Radar) Detector](Documents/Media/Meter_image_1.png)
 
 </div>
 
@@ -48,7 +48,7 @@
 | Document / Section | Link |
 |---|---|
 | Design Decisions & Methodology | [Methodology](#methodology) |
-| Bill of Materials (BoM) | `[PLACEHOLDER: Link to BOM file]` |
+| Bill of Materials (BoM) | [BoM](Documents/WiFi_Detector_BOM.md) |
 | PCB Assembly & Flashing | [Assembly Instructions](#assembly-instructions) |
 | Characterization Data | [Characterization Data](#characterization-data) |
 | Future Work | [Future Work](#future-work) |
@@ -61,11 +61,10 @@
 
 | Folder | Contents |
 |---|---|
-| [`BoMs/`](BoMs) | `[PLACEHOLDER: Bill of Materials spreadsheet]` |
-| [`Hardware/`](Hardware) | `[PLACEHOLDER: 3D-printed case/stand CAD/STL files & Gerber files]` |
-| [`KiCad/`](KiCad) | `[PLACEHOLDER: KiCad schematic and RF PCB layout files]` |
-| [`Media/`](Media) | PCB/Schematic renders, photos, and IDE screenshots |
-| [`Software/`](Software) | `[PLACEHOLDER: Arduino Nano firmware (.ino)]` |
+| [`BoMs/`](BoMs) | Bill of Materials spreadsheet |
+| [`Hardware/`](Hardware) | 3D-printed case/stand CAD/STL files & KiCAD Files |
+| [`Media/`](Documents/Media) | PCB/Schematic renders, photos, and IDE screenshots |
+| [`Software/`](Software) | Arduino Nano firmware (.ino) |
 
 ---
 
@@ -82,7 +81,7 @@ This semester we breadboarded a new circuit for the radar detection based on the
 ### Impact
 By creating an open source wifi detector, hobbyists will be able to take this design and repurpose it into whatever case they may need to work with Wifi signals. Building this device could also be a good introduction into RF signal processing and RF PCB design.
 
-### Spring 2026 Work
+## Spring 2026 Work
 During the Spring 2026 semester, the Open Source Hardware Enterprise (OSHE) team focused on designing and building a fully open-source Ka-band (26.5–40 GHz) radar detector structured around a two-PCB vertical stack and a custom CNC-machined 6061 aluminum horn antenna with a WR-28 waveguide. To validate the antenna prior to fabrication, the team ran electromagnetic simulations using openEMS and GNU Octave to analyze its reflection coefficient ($S_{11}$), impedance matching, and far-field directivity. On the RF PCB incoming Ka-band signals enter through a 2.92 mm coaxial connector, pass through an amplifier and an etched microstrip bandpass filter, and feed into a mixer. Because direct Ka-band synthesizers are cost-prohibitive, the team engineered a custom Local Oscillator chain generating 33.3–35.9 GHz: a Texas Instruments LMX2592 fractional-N PLL synthesizer (referenced to a 100 MHz crystal oscillator) drives a MACOM MAAM-011100-TR1000 amplifier and two frequency-doubling stages built from antiparallel pairs of MACOM MA4E1317 GaAs PIN diodes, separated by custom microstrip bandpass filters, quarter-wave stubs, and a final Mini-Circuits PMA3-15453+ amplifier.
 
 To process the down-converted Intermediate Frequency (IF) signal (100 MHz–2.7 GHz) produced by the mixer, the team implemented a multi-stage amplification and filtering chain designed to raise the signal from roughly -110 to -130 dB above the -45 dB threshold of an AD8314ARMZ RF detector. This chain begins with a low-noise PMA-5451+ amplifier to establish a low system noise floor, followed by three high-gain ERA-3+ amplifiers separated by 3 GHz LC low-pass filters. Beneath the RF board, the custom Control Board manages power distribution via USB-C, buck converters, LDOs, and negative voltage rails, while housing a Teensy 4.1 microcontroller. The Teensy 4.1 was programmed through the Arduino IDE to configure the LMX2592 synthesizer over SPI—monitoring its MUXOUT pin with automatic retries to verify PLL lock—and to read the AD8314ARMZ's 0–1 V analog output to trigger an alert LED whenever a signal exceeds a 0.3 V threshold.
@@ -99,7 +98,7 @@ This project aims to develop an open-source wifi detector that can be easily rep
 
 | Front View | Rear / Enclosure View |
 | :---: | :---: |
-| ![Main Wifi Detector Front](Media/detector-front.jpg) | ![Main Wifi Detector Back](Media/detector-back.jpg) |
+| ![Main Wifi Detector Front](Documents/Media/Meter_image_1.png) | ![Main Wifi Detector Back](Documents/Media/Meter_image_2.png) |
 
 *Figure 1: Main Wifi(Radar) Detector Images*
 
@@ -120,7 +119,7 @@ One thing to note is that as the frequency gets lower you can get more freedom, 
 
 <div align="center">
 
-![RF PCB Section](Media/rf-pcb-section.png)
+![RF PCB Section](Documents/Media/RF_PCD.png)
 
 *Figure 2: RF PCB section*
 
@@ -131,7 +130,7 @@ For the antenna, since we are just detecting wifi, we landed on a 2.4GHz centere
 
 <div align="center">
 
-![Wifi Antenna](Media/wifi-antenna.png)
+![Wifi Antenna](Documents/Media/Antenna.png)
 
 *Figure 3: Wifi antenna*
 
@@ -144,7 +143,7 @@ We chose this neat device over any other demodulating logarithmic amplifier beca
 
 <div align="center">
 
-![AD8317 Schematic](Media/ad8317-schematic.png)
+![AD8317 Schematic](Documents/Media/AD8317_SCH.png)
 
 *Figure 4: AD8317 schematic*
 
@@ -157,7 +156,7 @@ $$C_{FLT} = \frac{1}{(2\pi \times 1.5\text{ k}\Omega \times \text{Video Bandwidt
 
 <div align="center">
 
-![CFLT Calculation](Media/cflt-calc.png)
+![CFLT Calculation](Documents/Media/CFLT.png)
 
 *Figure 5: CFLT calc*
 
@@ -181,7 +180,7 @@ Between the TADJ pin and GND you put a resistor ($R_{\text{TADJ}}$) of a chosen 
 
 <div align="center">
 
-![RTADJ Selection Table](Media/rtadj-table.png)
+![RTADJ Selection Table](Documents/Media/RTADJ.png)
 
 *Figure 6: RTADJ selection table*
 
@@ -194,7 +193,7 @@ Everything on this PCB is powered by 5V. For simplicity and universal use we opt
 
 <div align="center">
 
-![USB-C Power Circuit](Media/usbc-power-circuit.png)
+![USB-C Power Circuit](Documents/Media/Power_Supply.png)
 
 *Figure 7: USB-C power circuit*
 
@@ -205,7 +204,7 @@ The meter that was used as an output display was a Central Scientific Company DC
 
 <div align="center">
 
-![CENCO Volt-Ammeter](Media/cenco-volt-ammeter.jpg)
+![CENCO Volt-Ammeter](Documents/Media/VoltAmmeter.png)
 
 *Figure 8: CENCO Volt-Ammeter*
 
@@ -215,7 +214,7 @@ To keep the meter from browning out the nano an array of resistors in parallel a
 
 <div align="center">
 
-![Dunkin Bag Napkin Sketch](Media/dunkin-napkin-sketch.jpg)
+![Dunkin Bag Napkin Sketch](Documents/Media/Dunkin.png)
 
 *Figure 9: Dunkin Bag Napkin Sketch*
 
@@ -279,7 +278,7 @@ const byte meterStates[10] = {
 
 > **TODO:** Replace the placeholder below with the direct link to your BOM file in this repository.
 
-Visit `[PLACEHOLDER: Link to BOM]` for the full Bill of Materials for this project.
+Visit [BoM](Documents/WiFi_Detector_BOM.md) for the full Bill of Materials for this project.
 
 ---
 
@@ -309,10 +308,10 @@ Visit `[PLACEHOLDER: Link to BOM]` for the full Bill of Materials for this proje
 ## Assembly Instructions
 
 ### 1. Gather Materials
-- Refer to the BOM for parts on the GitHub (`[PLACEHOLDER: Link to BOM]`).
+- Refer to the BOM for parts on the GitHub [BoM](Documents/WiFi_Detector_BOM.md).
 
 ### 2. Order the PCB
-- PCB gerber files can be found on the GitHub (`[PLACEHOLDER: Link to Gerbers]`).
+- PCB files can be found on the GitHub [Hardware](Documents/Hardware).
 - We used **JLCPCB**.
 
 ### 3. Solder Parts to Board
@@ -325,13 +324,13 @@ Visit `[PLACEHOLDER: Link to BOM]` for the full Bill of Materials for this proje
   - If inexperienced with hand soldering small components, look into YouTube tutorials on best methods for the specific footprint.
 
 ### 4. Flash the Code to the Arduino Nano
-- Arduino code is provided in the GitHub (`[PLACEHOLDER: Link to Software folder]`).
+- Arduino code is provided in the GitHub [Software](Software).
 - Download the newest version of Arduino IDE: https://www.arduino.cc/en/software/
 - Download the **Arduino AVR Boards** library:
 
 <div align="center">
 
-![Arduino AVR Boards Library](Media/arduino-avr-boards.png)
+![Arduino AVR Boards Library](Documents/Media/Arduino1.png)
 
 </div>
 
@@ -339,7 +338,7 @@ Visit `[PLACEHOLDER: Link to BOM]` for the full Bill of Materials for this proje
 
 <div align="center">
 
-![Select Arduino Nano in Arduino IDE](Media/arduino-select-nano.png)
+![Select Arduino Nano in Arduino IDE](Documents/Media/Arduino2.png)
 
 </div>
 
@@ -347,12 +346,12 @@ Visit `[PLACEHOLDER: Link to BOM]` for the full Bill of Materials for this proje
 
 <div align="center">
 
-![Arduino IDE Upload Button](Media/arduino-upload-button.png)
+![Arduino IDE Upload Button](Documents/Media/Arduino3.png)
 
 </div>
 
 ### 5. Print Out the Case
-- The files for the case can be found in the Hardware section (`[PLACEHOLDER: Link to Hardware folder]`).
+- The files for the case can be found in the Hardware section [Hardware](Documents/Hardware).
 - We created the case and stand to drive this old meter.
 - Modify the case however you need for your use case.
 
