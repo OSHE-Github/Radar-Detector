@@ -215,6 +215,10 @@ To keep the meter from browning out the nano an array of resistors in parallel a
 
 *Figure 9: Dunkin Bag Napkin Sketch*
 
+![Resistor Bank](Resistor_Bank.jpg)
+
+*Figure 10: Resistor Bank*
+
 </div>
 
 An unexpected issue was also solved here; the voltage output from a GPIO pin is only 5 volts at no current and drops as current rises. This is to be expected from a microcontroller that was never intended to be a power source but in our case it made display through voltage measurement slightly more challenging. After more napkin sketching and fiddling with the resistors we were able to get the voltmeter to go as high as 4 volts after which adding more GPIO pins would no longer increase the voltage.
@@ -265,7 +269,7 @@ const byte meterStates[10] = {
 
 <div align="center">
 
-*Figure 10: Threshold settings in the code*
+*Figure 11: Threshold settings in the code*
 
 </div>
 
