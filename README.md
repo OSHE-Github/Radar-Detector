@@ -34,7 +34,7 @@ Originally scoped as a Ka, K, and X band radar detector, the project pivoted mid
 | Folder | Contents |
 |---|---|
 | [`BoMs/`](BoMs) | Bill of Materials spreadsheet *(update folder name if different)* |
-| [`Hardware/`](Hardware) | 3D-printed enclosure & meter stand CAD/STL files, Gerber files |
+| [`Hardware/`](Documents/Hardware) | 3D-printed enclosure & meter stand CAD/STL files, Gerber files |
 | [`KiCad/`](KiCad) | KiCad schematic and RF PCB layout files |
 | [`Media/`](Media) | PCB/schematic renders, build photos, and IDE screenshots |
 | [`Software/`](Software) | Arduino Nano firmware (`.ino`) |
@@ -181,7 +181,7 @@ Visit the [`BoMs/`](Documents/WiFi_Detector_BOM.md) page for the full component 
    - Download the latest [Arduino IDE](https://www.arduino.cc/en/software/) and install the **Arduino AVR Boards** package via Boards Manager.
    - Select **Tools → Board → Arduino AVR Boards → Arduino Nano** and choose the correct **COM Port**.
    - Open the sketch from [`Software/`](Software) and click **Upload**.
-5. **3D Print the Case:** Print the enclosure and meter stand files from [`Hardware/`](Hardware) (or modify them to fit your own display).
+5. **3D Print the Case:** Print the enclosure and meter stand files from [`Hardware/`](Documents/Hardware) (or modify them to fit your own display).
 6. **Calibrate for Room Noise:**
    - **Via Serial Monitor (default):** Power the Nano over USB from your computer, open the Serial Monitor to observe the room's running average voltage, and tune `thresholds[]` accordingly.
    - **Via External Display:** Modify the sketch to print the running average to your display, power the unit via USB-C in the test area, and tune `thresholds[]` based on those readings.
