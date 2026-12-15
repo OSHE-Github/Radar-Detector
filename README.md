@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![OSHE WiFi (Radar) Detector](Media/Meter image 1.pdf.jpg)
+![OSHE WiFi (Radar) Detector](Media/Meter_image_1.pdf)
 
 </div>
 
