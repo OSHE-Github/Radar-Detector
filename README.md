@@ -116,7 +116,7 @@ One thing to note is that as the frequency gets lower you can get more freedom, 
 
 <div align="center">
 
-![RF PCB Section](Documents/Media/RF_PCD.png)
+![RF PCB Section](Documents/Media/RF_PCB.png)
 
 *Figure 2: RF PCB section*
 
@@ -263,8 +263,6 @@ const byte meterStates[10] = {
 
 <div align="center">
 
-![Threshold Settings in Code](Media/code-thresholds.png)
-
 *Figure 10: Threshold settings in the code*
 
 </div>
@@ -348,7 +346,7 @@ Visit [BoM](Documents/WiFi_Detector_BOM.md) for the full Bill of Materials for t
 </div>
 
 ### 5. Print Out the Case
-- The files for the case can be found in the Hardware section [Hardware](Documents/Hardware).
+- The files for the case can be found in the Hardware section [KiCAD](Documents/KiCAD).
 - We created the case and stand to drive this old meter.
 - Modify the case however you need for your use case.
 
