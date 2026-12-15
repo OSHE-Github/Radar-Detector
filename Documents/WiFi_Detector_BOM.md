@@ -8,7 +8,7 @@ This Bill of Materials summarizes the components purchased for the **2.4 GHz Wi-
 
 | Ref. | Part Name | Description / Footprint | Qty. | Unit Cost | Total | Link / Supplier |
 |:---|:---|:---|---:|---:|---:|:---|
-| XXX | **2.4 GHz antenna** | Taoglas GW.26.0151 (from supplier URL) · External antenna | 1 | $10.05 | $10.05 | [DigiKey product](https://www.digikey.com/en/products/detail/taoglas-limited/GW-26-0151/2332690?s=N4IgTCBcDaIJwGYCMBaJAGAbAlA5AIiALoC%2BQA) |
+| XX | **2.4 GHz antenna** | Taoglas GW.26.0151 (from supplier URL) · External antenna | 1 | $10.05 | $10.05 | [DigiKey product](https://www.digikey.com/en/products/detail/taoglas-limited/GW-26-0151/2332690?s=N4IgTCBcDaIJwGYCMBaJAGAbAlA5AIiALoC%2BQA) |
 | U1 | **AD8317** | AD8317ACPZ-R7 · AD8317 LFCSP-8 EP | 1 | $14.04 | $14.04 | [DigiKey](https://www.digikey.com/) — 505-AD8317ACPZ-R7CT-ND |
 | U2 | **RP-SMA** | RF2-100D-T-00-50-G-HDW-RP · Custom Adam Tech THT | 1 | $5.74 | $5.74 | [DigiKey](https://www.digikey.com/) — 2057-RF2-100D-T-00-50-G-HDW-RP-ND |
 | C1, C2 | **47 nF** | GRM155R71C473KA01D · 402 | 10 | $0.04 | $0.43 | [DigiKey product](https://www.digikey.com/en/products/detail/tdk/CGA2B1X7R1E473M050BC/3949485?s=N4IgTCBcDaIMIHECCYBCBGAGgdgEroFEAWbAZgFkAGAVktThAF0BfIA) |
@@ -27,5 +27,6 @@ This Bill of Materials summarizes the components purchased for the **2.4 GHz Wi-
 | BZ1 | **Piezo buzzer** | PS1240P02BT · TDK PS1240 footprint | 1 | $0.73 | $0.73 | [DigiKey](https://www.digikey.com/) — 445-2525-1-ND |
 | CR1 | **green LED** | C503B-GCN-CY0C0791 · 5 mm THT | 1 | $0.29 | $0.29 | [DigiKey](https://www.digikey.com/) — C503B-GCN-CY0C0791-ND |
 | A1 | **Arduino Nano v3.x** | A000005 · Arduino Nano module footprint | 1 | $25.70 | $25.70 | [DigiKey](https://www.digikey.com/) — 1050-1001-ND |
+| XX | **Optional Display** | OLED 4pin Display | 1 | $9.99 | $9.99  | [Amazon](https://www.amazon.com/Wishiot-Display-Self-Luminous-Compatible-Raspberry/dp/B0D1C51G48/ref=sr_1_1_sspa?channelId=500&clpRedir=Y&dib=eyJ2IjoiMSJ9.wmW83Dmxfyl5RxdfjV1gHlwW13m-YNHOj_O7pUk8C5hXt3PiAUxrzGXYkvY5DOdaPW4KVSTj_WyXlZm-9iJ21uRlLGUR3Q9ECZG9b2AOyb0vd5gkcyYcocDhRf2rk246wnX-L95Xe9TB8UCpu_ZeP42k_7TEGe68WMblCnQvgPEZNuURYh331WjGy8uZ5ERAIjj3bZiqQDyiymKljdPvxUh2eiKjob6ycXbQtuzh55J09QnrrkrcyWGprcrsSEoXg4Bo6nygBVePHsIZkofFdr1xNGsAwrxCK49Pldk9k5I.TxxFHe0vpiUp1rH57HvpKt0jIA1hgULP7xuTPwwrBx4&dib_tag=se&keywords=SSD1306&plpRedirect=mhFallback&qid=1797298181&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)|
 
 **Total Component Cost: $62.76**
