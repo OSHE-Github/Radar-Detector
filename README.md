@@ -215,7 +215,7 @@ To keep the meter from browning out the nano an array of resistors in parallel a
 
 *Figure 9: Dunkin Bag Napkin Sketch*
 
-![Resistor Bank](Resistor_Bank.jpg)
+![Resistor Bank](Documents/Media/Resistor_Bank.jpg)
 
 *Figure 10: Resistor Bank*
 
